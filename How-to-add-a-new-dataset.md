@@ -31,3 +31,4 @@
 * Open RStudio project file. Build package. The new dataset should be listed at the end of the `list_datasets()` output. Confirm that `read_dataset()` will parse it; fix any errors if not
 * Make a commit message of "Metadata for #xxx" (fill in the issue number)
 * Push and open a PR if you want
+* Note at this point you can use `csr_report_dataset()` to generate a report-may be handy to check map, etc.; but I usually do this only after data ingest
